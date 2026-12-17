@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mac-duplicate-finder"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Find byte-identical files and verify extracted ZIP folders on macOS"
+
+[project.scripts]
+mac-duplicate-finder = "mac_duplicate_finder:main"
+
+[tool.setuptools]
+py-modules = ["mac_duplicate_finder"]
